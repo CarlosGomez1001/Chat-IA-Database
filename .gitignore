@@ -1,0 +1,9 @@
+
+# Ignore the .env file
+.env
+
+# Ignore virtual environment directories
+env/
+
+test.py
+test2.py
